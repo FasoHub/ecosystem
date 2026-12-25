@@ -29,7 +29,7 @@ Chaque package est décliné en deux dépôts dédiés : un port **Go** (`go/<pa
 
 | Package | Référence Laravel PHP | Dépôt Go | Dépôt Rust | Priorité | Statut |
 |---|---|---|---|---|---|
-| `sanctum` | `laravel/sanctum` | [`FasoHub/sanctum-go`](https://github.com/FasoHub/sanctum-go) | [`FasoHub/sanctum-rs`](https://github.com/FasoHub/sanctum-rs) | **P0** | Initialisé |
+| `sanctum` | `laravel/sanctum` | [`FasoHub/sanctum-go`](https://github.com/FasoHub/sanctum-go) | [`FasoHub/sanctum-rs`](https://github.com/FasoHub/sanctum-rs) | **P0** | Implémenté (`0.1.0`) |
 | `cashier` | `laravel/cashier` | [`FasoHub/cashier-go`](https://github.com/FasoHub/cashier-go) | [`FasoHub/cashier-rs`](https://github.com/FasoHub/cashier-rs) | **P0** | Initialisé |
 | `image` | `intervention/image` | [`FasoHub/image-go`](https://github.com/FasoHub/image-go) | [`FasoHub/image-rs`](https://github.com/FasoHub/image-rs) | **P1** | Initialisé |
 | `tenancy` | `stancl/tenancy` | [`FasoHub/tenancy-go`](https://github.com/FasoHub/tenancy-go) | [`FasoHub/tenancy-rs`](https://github.com/FasoHub/tenancy-rs) | **P1** | Initialisé |
@@ -149,7 +149,7 @@ Chaque version publiée déclare et teste explicitement les versions cibles de *
 
 | Package | Référence Laravel PHP | Laravel Go | Laravel Rust | Statut |
 |---|---|---|---|---|
-| `sanctum` | 11.x, 12.x | 0.4.x | 0.4.x | En préparation |
+| `sanctum` | 11.x, 12.x | 0.4.x | 0.4.x | Implémenté (`0.1.0`) |
 | `cashier` | 11.x, 12.x | 0.4.x | 0.4.x | En préparation |
 | `image` | 11.x, 12.x | 0.4.x | 0.4.x | Planifié |
 | `tenancy` | 11.x, 12.x | 0.4.x | 0.4.x | Planifié |
