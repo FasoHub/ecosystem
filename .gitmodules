@@ -1,0 +1,42 @@
+[submodule "go/cashier-go"]
+	path = go/cashier-go
+	url = https://github.com/FasoHub/cashier-go.git
+[submodule "go/image-go"]
+	path = go/image-go
+	url = https://github.com/FasoHub/image-go.git
+[submodule "go/mcp-go"]
+	path = go/mcp-go
+	url = https://github.com/FasoHub/mcp-go.git
+[submodule "go/pulse-go"]
+	path = go/pulse-go
+	url = https://github.com/FasoHub/pulse-go.git
+[submodule "go/sanctum-go"]
+	path = go/sanctum-go
+	url = https://github.com/FasoHub/sanctum-go.git
+[submodule "go/socialite-providers-go"]
+	path = go/socialite-providers-go
+	url = https://github.com/FasoHub/socialite-providers-go.git
+[submodule "go/tenancy-go"]
+	path = go/tenancy-go
+	url = https://github.com/FasoHub/tenancy-go.git
+[submodule "rust/cashier-rs"]
+	path = rust/cashier-rs
+	url = https://github.com/FasoHub/cashier-rs.git
+[submodule "rust/image-rs"]
+	path = rust/image-rs
+	url = https://github.com/FasoHub/image-rs.git
+[submodule "rust/mcp-rs"]
+	path = rust/mcp-rs
+	url = https://github.com/FasoHub/mcp-rs.git
+[submodule "rust/pulse-rs"]
+	path = rust/pulse-rs
+	url = https://github.com/FasoHub/pulse-rs.git
+[submodule "rust/sanctum-rs"]
+	path = rust/sanctum-rs
+	url = https://github.com/FasoHub/sanctum-rs.git
+[submodule "rust/socialite-providers-rs"]
+	path = rust/socialite-providers-rs
+	url = https://github.com/FasoHub/socialite-providers-rs.git
+[submodule "rust/tenancy-rs"]
+	path = rust/tenancy-rs
+	url = https://github.com/FasoHub/tenancy-rs.git

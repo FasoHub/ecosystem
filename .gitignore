@@ -1,0 +1,10 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local env files
+.env
+.env.*
