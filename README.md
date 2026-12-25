@@ -31,7 +31,7 @@ Chaque package est décliné en deux dépôts dédiés : un port **Go** (`go/<pa
 |---|---|---|---|---|---|
 | `sanctum` | `laravel/sanctum` | [`FasoHub/sanctum-go`](https://github.com/FasoHub/sanctum-go) | [`FasoHub/sanctum-rs`](https://github.com/FasoHub/sanctum-rs) | **P0** | Implémenté (`0.1.0`) |
 | `cashier` | `laravel/cashier` | [`FasoHub/cashier-go`](https://github.com/FasoHub/cashier-go) | [`FasoHub/cashier-rs`](https://github.com/FasoHub/cashier-rs) | **P0** | Implémenté (`0.1.0`) |
-| `image` | `intervention/image` | [`FasoHub/image-go`](https://github.com/FasoHub/image-go) | [`FasoHub/image-rs`](https://github.com/FasoHub/image-rs) | **P1** | Initialisé |
+| `image` | `intervention/image` | [`FasoHub/image-go`](https://github.com/FasoHub/image-go) | [`FasoHub/image-rs`](https://github.com/FasoHub/image-rs) | **P1** | Implémenté (`0.1.0`) |
 | `tenancy` | `stancl/tenancy` | [`FasoHub/tenancy-go`](https://github.com/FasoHub/tenancy-go) | [`FasoHub/tenancy-rs`](https://github.com/FasoHub/tenancy-rs) | **P1** | Initialisé |
 | `pulse` | `laravel/pulse` | [`FasoHub/pulse-go`](https://github.com/FasoHub/pulse-go) | [`FasoHub/pulse-rs`](https://github.com/FasoHub/pulse-rs) | **P2** | Initialisé |
 | `mcp` | `laravel/mcp` | [`FasoHub/mcp-go`](https://github.com/FasoHub/mcp-go) | [`FasoHub/mcp-rs`](https://github.com/FasoHub/mcp-rs) | **P3** | Initialisé |
@@ -151,7 +151,7 @@ Chaque version publiée déclare et teste explicitement les versions cibles de *
 |---|---|---|---|---|
 | `sanctum` | 11.x, 12.x | 0.4.x | 0.4.x | Implémenté (`0.1.0`) |
 | `cashier` | 11.x, 12.x | 0.4.x | 0.4.x | Implémenté (`0.1.0`) |
-| `image` | 11.x, 12.x | 0.4.x | 0.4.x | Planifié |
+| `image` | 11.x, 12.x | 0.4.x | 0.4.x | Implémenté (`0.1.0`) |
 | `tenancy` | 11.x, 12.x | 0.4.x | 0.4.x | Planifié |
 | `pulse` | 11.x, 12.x | 0.4.x | 0.4.x | Planifié |
 | `mcp` | 11.x, 12.x | 0.4.x | 0.4.x | Planifié |
